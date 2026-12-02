@@ -32,6 +32,14 @@
       "subdir": "modules/intake-mechanism",
       "kind": "robot",
       "order": 13
+    },
+    {
+      "id": "statebased-mechanism",
+      "title": "Subsystem : Statebased Mechanism",
+      "description": "Statebased Mechanism",
+      "subdir": "modules/statebased-mechanism",
+      "kind": "robot",
+      "order": 14
     }
   ]
 }
