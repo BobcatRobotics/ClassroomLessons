@@ -40,6 +40,14 @@
       "subdir": "modules/statebased-mechanism",
       "kind": "robot",
       "order": 14
+    },
+    {
+      "id": "swerve-mechanism",
+      "title": "Subsystem : Swerve Mechanism",
+      "description": "Swerve Mechanism",
+      "subdir": "modules/swerve-mechanism",
+      "kind": "robot",
+      "order": 15
     }
   ]
 }
